@@ -9,11 +9,15 @@ public class Employee1 implements Cloneable {
 		this.id = id;
 		this.name = name;
 		this.salary = salary;
+		
+//		if(salary<0) {
+//			System.err.println("wrong input");
+//		}else {
+			
+			
+//		}
 	}
-     @Override
-     public Object clone() throws CloneNotSupportedException{
-  	   return super.clone();
-     }
+     
 	
      
 }
